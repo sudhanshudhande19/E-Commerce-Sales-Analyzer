@@ -1,0 +1,11 @@
+,Order_ID,Gross_Sales,total_Cost,Discount_Amount,Net_Sales,profit,Profit_Percentage
+Total_Orders,1000.0,,,,,,
+Total_Gross_sales,,8614412.0,,,,,
+Total_Cost,,,5632794.24,,,,
+Total_Discount_Amount,,,,899284.35,,,
+Total_Net_Sales,,,,,7715127.649999999,,
+Total_Profit,,,,,,2082333.4100000001,
+Average_Profit_per_Order,,,,,,2082.33341,
+Highest_Profit_Order,,,,,,16306.300000000003,
+Lowest_Profit_Order,,,,,,-828.4000000000015,
+Average_Profit_Percentage,,,,,,,30.929674712328083
