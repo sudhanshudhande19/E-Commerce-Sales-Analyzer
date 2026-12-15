@@ -233,13 +233,3 @@ B.Tech – Artificial Intelligence
  
 ---
  
-## 📄 License
- 
-This project is created for educational and learning purposes. See the [LICENSE](LICENSE) file for details.
- 
-<div align="center">
- 
-⭐ If you found this project useful, consider giving it a star!
- 
-</div>
- 
