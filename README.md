@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="banner.svg" alt="E-Commerce Sales Data Analyzer Banner" width="100%">
+<img src="assets/banner.svg" alt="E-Commerce Sales Data Analyzer Banner" width="100%">
  
 # 🛒 E-Commerce Sales Data Analyzer
  
