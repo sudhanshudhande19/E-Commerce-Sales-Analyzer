@@ -113,6 +113,21 @@ This file contains the complete task list for the E-Commerce Sales Data Analyzer
 - Write a clear repository description.
 - Add screenshots or sample charts to the repository if useful.
 
+## Task 13 – MySQL Database
+
+- Connect Python with MySQL.
+- Create the `ecommerce_project_db` database and `sales` table.
+- Insert the cleaned data into the table.
+- Run SQL queries for order status, city-wise sales, top 5 products, and top 10 customers.
+
+## Task 14 – Linear Regression
+
+- Use `Quantity`, `Unit_Price`, and `Discount_Percent` as features and `Net_Sales` as the target.
+- Use Completed orders and split the data into training and testing sets.
+- Train a Linear Regression model.
+- Evaluate it using MAE, RMSE, and R² score.
+- Create an actual vs predicted chart and predict a new order.
+
 ---
 
 ## Project Completion Checklist
@@ -129,6 +144,8 @@ This file contains the complete task list for the E-Commerce Sales Data Analyzer
 - [ ] Task 10 – Profit and Discount Analysis
 - [ ] Task 11 – Advanced Sales Insights and Final Reports
 - [ ] Task 12 – Project Documentation and GitHub
+- [ ] Task 13 – MySQL Database
+- [ ] Task 14 – Linear Regression
 
 ## Notes
 
